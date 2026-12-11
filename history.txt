@@ -1,0 +1,568 @@
+    1  git push --delete origin CR102
+    2  ls
+    3  clear
+    4  cd ..
+    5  mkdir week3-b
+    6  cd week3-b
+    7  cd ..
+    8  clear
+    9  ls
+   10  rm week3-b
+   11  rmdir week3-b
+   12  ls
+   13  git clone git@github.com:X00226060-Keith/devopsWeek1.git
+   14  ls
+   15  mv devop* week3-b
+   16  clear
+   17  ls
+   18  cd week3-b
+   19  clear
+   20  ls
+   21  la
+   22  clear
+   23  git branch CR103
+   24  git checkout CR103
+   25  echo echo CR103 pushed by Glen Johnston
+   26  echo echo CR103 pushed by Glen Johnston >> cr103.sh
+   27  vi .
+   28  bash cr103.sh
+   29  git add cr103.sh
+   30  git commit -m CR103
+   31  git push -u origin CR103
+   32  git checkout main
+   33  clear
+   34  git statu
+   35  clear
+   36  git status
+   37  vi .
+   38  bash hellow.sh
+   39  git statuw
+   40  git status
+   41  git add .
+   42  git commit -m CR104
+   43  git push -u origin main
+   44  curl icanhazip.com
+   45  mongosh "mongodb+srv://advancedb-lab2.sszhukg.mongodb.net/" --apiVersion 1 --username x00222712_db_user
+   46  curl icanhazip.com
+   47  mongosh "mongodb+srv://advancedb-lab2.sszhukg.mongodb.net/" --apiVersion 1 --username x00222712_db_user
+   48  curl icanhazip.com
+   49  ls
+   50  cd devops
+   51  ls
+   52  mkdir week4
+   53  cd week4
+   54  clear
+   55  git init
+   56  git branch -m main
+   57  git remote add origin git@github.com:X00222712/devsopsProj.git
+   58  touch setup.sh
+   59  vi .
+   60  bash setup.sh
+   61  vi .
+   62  bash setup.sh
+   63  vi .
+   64  bash setup.sh
+   65  vi .
+   66  bash setup.sh
+   67  ls
+   68  rm setup.sh
+   69  clear
+   70  ls
+   71  touch setup.sh
+   72  clear
+   73  vi .
+   74  touch setup.sh
+   75  vi .
+   76  bash setup.sh
+   77  vi .
+   78  bash setup.sh
+   79  vi .
+   80  rm count*.sh
+   81  bash setup.sh
+   82  vi .
+   83  bash count1.sh
+   84  vi .
+   85  clear
+   86  vi .
+   87  clear
+   88  ls
+   89  bash count10.sh
+   90  bash count1.sh
+   91  git commit -m "Big bang"
+   92  clear
+   93  add .
+   94  clear
+   95  lks
+   96  ls
+   97  rm setup.sh
+   98  git add .
+   99  clear
+  100  ls
+  101  git commit -m "Big bang"
+  102  git push -u origin main
+  103  clear
+  104  vi .
+  105  bash count10.sh
+  106  git fetch origin
+  107  git checkout 12-fix-count-10
+  108  CLEAR
+  109  clear
+  110  git status
+  111  vi .
+  112  git add .
+  113  git push "Fixed #12"
+  114  git commit -m "Fixed #12"
+  115  git push -u origin 12-fix-count-10
+  116  clear
+  117  git checkout 12-fix-count-10
+  118  checkout main
+  119  git checkout main
+  120  clear
+  121  git checkout 12-fix-count-10
+  122  ls
+  123  la
+  124  cd .ssh
+  125  cd devops
+  126  ls
+  127  touch CA1
+  128  cd CA1
+  129  ls
+  130  rm CA1
+  131  mkfir CA1
+  132  mkdir CA1
+  133  cd CA1
+  134  touch setup.sh
+  135  ls
+  136  vi .
+  137  bash setup.sh
+  138  clear
+  139  git status
+  140  git remote add origin git@github.com:pearse1104/X00222712.git
+  141  rm setup.sh
+  142  ls
+  143  git push -u origin main
+  144  cd devops
+  145  clear
+  146  ls
+  147  mkdir v1
+  148  cd v1
+  149  ls
+  150  git clone git@github.com:X00222712/devsopsProj.git
+  151  git checkout 15-1(onr)
+  152  git checkout 15-1(one)
+  153  git checkout "15-1(one)"
+  154  clear
+  155  ls
+  156  cd devops*
+  157  cd devsops*
+  158  clear
+  159  git checkout "15-1(one)"
+  160  clear
+  161  ls
+  162  git status
+  163  vi .
+  164  cat count1.sh
+  165  git commit -m "One V2"
+  166  git add .
+  167  git commit -m "One V2"
+  168  git staus
+  169  git status
+  170  git push -u origin 15-1(one)
+  171  git push -u origin "15-1(one)"
+  172  cd .. 
+  173  cd ..
+  174  mkdir v2
+  175  mv v2 v3
+  176  mv v1 v2
+  177  mv v3 v1
+  178  cd v1
+  179  git clone git@github.com:X00222712/devsopsProj.git
+  180  cd dev*
+  181  clear
+  182  ls
+  183  git checkout -b 14-v1
+  184  git status
+  185  vi .
+  186  cat count1.sh
+  187  git commit -m "V1"
+  188  git add .
+  189  git commit -m "V1"
+  190  git push -u origin 14-v1
+  191  git pull origin
+  192  clear
+  193  git status
+  194  cat count1.sh
+  195  git log --oneline
+  196  clear
+  197  cd ../..
+  198  mkdir mergeTets
+  199  mv mergeTets mergeTest
+  200  cd mergeTest
+  201  git clone git@github.com:X00222712/devsopsProj.git
+  202  cd dev*
+  203  clear
+  204  ls
+  205  clear
+  206  git log --oneline
+  207  clear
+  208  git status
+  209  git merge 14-v1
+  210  git merge origin/14-v1
+  211  git merge origin/15-v2
+  212  vi .
+  213  git merge origin/15-v2
+  214  git status
+  215  git add count1.sh
+  216  git merge origin/15-v2
+  217  git commit -m "Fix merge"
+  218  git add count1.sh
+  219  git merge origin/15-v2
+  220  git status
+  221  git push -u origin merge-v1-v2
+  222  clear
+  223  git push -u main
+  224  git push -u origin main
+  225  clear
+  226  cd ../..
+  227  clear
+  228  mkdir 2-v1 | cd
+  229  cd 2-v1
+  230  clear
+  231  git clone git@github.com:X00222712/devsopsProj.git
+  232  cd dev*
+  233  clear
+  234  ls
+  235  clear
+  236  git checkout -b "#15 2 V1"
+  237  git checkout -b "#16 2-V1"
+  238  git checkout -b "2-V1 #16"
+  239  git checkout -b 2-V1
+  240  vi .
+  241  cat count2.sh
+  242  git commit -m "Two V1"
+  243  git add .
+  244  git commit -m "Two V1"
+  245  git push -u 2-V1
+  246  git push -u origin 2-V1
+  247  cd ../..
+  248  clear
+  249  mkdir 2-v2
+  250  cd 2-v2
+  251  git clone git@github.com:X00222712/devsopsProj.git
+  252  vi .
+  253  cd dev*
+  254  cat count2.sh
+  255  git add count2.sh
+  256  vi .
+  257  git checkout -b 2-V2
+  258  vi .
+  259  git add count2.sh
+  260  git commit -m "Two V2"
+  261  git push origin 2-v2
+  262  git push -u origin 2-v2
+  263  clear
+  264  git status
+  265  git push -u origin 2-V2
+  266  cat count2.sh
+  267  git log --oneline
+  268  ls
+  269  cd devops
+  270  clear
+  271  ls
+  272  clear
+  273  mkdir CA1
+  274  ls
+  275  cd CA1
+  276  ls
+  277  clear
+  278  gh
+  279  clear
+  280  cd ..
+  281  ls
+  282  mkdir devopsCA1sw
+  283  git clone git@github.com:pearse1104/CA1-SOFTWARE.git
+  284  clear
+  285  ls
+  286  cd CA1-*
+  287  ls
+  288  bash user-setup.sh
+  289  ls
+  290  cd .. 
+  291  cd devopsCA1sw
+  292  git init
+  293  git branch -m main
+  294  cp ../CA1-SOFTWARE/* ./
+  295  ls
+  296  git commit -m "big bang"
+  297  git add .
+  298  git commit -m "big bang"
+  299  git remote add origin git@github.com:X00222712/devopsCA1sw.git
+  300  git push -u origin main
+  301  cd ../CA1
+  302  cd ..
+  303  git clone git@github.com:pearse1104/X00222712.git
+  304  ls
+  305  cd X00222712
+  306  ls
+  307  cp ../CA1-SOFTWARE/* ./
+  308  ls
+  309  rm user.txt
+  310  bash user-setup.sh
+  311  cat user.txt
+  312  git commit -m "Added users"
+  313  git add .
+  314  git commit -m "Added users"
+  315  git push -u origin main
+  316  git checkout myCA1branch
+  317  git checkout -b myCA1branch
+  318  vi .
+  319  git add user.txt
+  320  git commit -m "version2"
+  321  git push -u origin myCA1branch
+  322  git checkout main
+  323  git merge -h
+  324  git merge myCA1branch
+  325  history > history.txt
+  326  git add .
+  327  git commit -m "end of ca"
+  328  git push -u origin main
+  329  clear
+  330  docker run --name redis-tutorial -p 6379:6379 -d redis:latest
+  331  docker exec -it redis-tutorial redis-cli
+  332  INCR api:rate:ip192.168.1.1
+  333  ls
+  334  cd devops
+  335  ls
+  336  mkdir
+  337  mkdir lab9
+  338  cd lab9
+  339  clear
+  340  ls
+  341  clear
+  342  touch validate-data.sh
+  343  vi .
+  344  mv validate-data.sh validate.py
+  345  vi .
+  346  python3
+  347  python3 validate.py "Glen" "0831122334"
+  348  VI .
+  349  vi .
+  350  python3 validate.py "Glen" "0831122334"
+  351  vi .
+  352  touch tests.sh
+  353  vi .
+  354  bash tests.sh
+  355  git init
+  356  git branch -m main
+  357  clear
+  358  git status
+  359  mkdir .github
+  360  la
+  361  cd .github
+  362  mkdir workflows
+  363  la
+  364  cd workflows
+  365  touch basictests.yml
+  366  cd devops/lab9
+  367  vi .
+  368  vi .
+  369  rm tests.sh
+  370  clear
+  371  ls
+  372  clear
+  373  git remote add origin https://github.com/X00222712/devops-lab9.git
+  374  git add .
+  375  git commit -m "Big Bang"
+  376  git push -u origin main
+  377  git remote seturl origin git@github.com:X00222712/devops-lab9.git
+  378  git remote set-url origin git@github.com:X00222712/devops-lab9.git
+  379  git push -u origin main
+  380  ls
+  381  clear
+  382  docker run
+  383  --
+  384  name cassandra
+  385  -
+  386  lab
+  387  -
+  388  p 9042:9042
+  389  -
+  390  d cassandra:latest
+  391  docker run --name cassandra
+  392  -
+  393  lab
+  394  -
+  395  p 9042:9042 -d cassandra:latest
+  396  docker run --name cassandra-lab -p 9042:9042 -d cassandra:latest 
+  397  docker exec -it cassandra-lab cqls 
+  398  docker exec -it cassandra-lab cqlsh
+  399  clear
+  400  docker ps
+  401  docker exec -it cassandra-lab cqlsh
+  402  docker rm -f cassandra-lab 
+  403  cd devops
+  404  ls
+  405  mkdir week10
+  406  cd week10
+  407  clear
+  408  ls
+  409  tar xcf doc.tar
+  410  tar xvf doc.tar
+  411  cd docker-bash
+  412  ls
+  413  vi .
+  414  clear
+  415  docker build -t bash
+  416  docker build -t bash .
+  417  docker run -t bash
+  418  I totally didn't forget the .
+  419  clear
+  420  histort
+  421  history
+  422  clear
+  423  cd ../docker-py2test
+  424  ls
+  425  vi .
+  426  docker build -t bash .
+  427  docker run -t bash
+  428  clear
+  429  cd ../docker-py3test
+  430  vi .
+  431  touch dockerfile
+  432  vi .
+  433  docker build -t bash .
+  434  docker run -t bash
+  435  docker ps -a
+  436  clear
+  437  docker run -it unbuntu bash
+  438  cd devops/week10
+  439  docker run -it ubuntu bash
+  440  clear
+  441  docker ps
+  442  docker run -it ubuntu bash
+  443  docker ps -a
+  444  docker ps
+  445  mongosh "mongodb+srv://advancedb-ca2.r274ctl.mongodb.net/" --apiVersion 1 --username x00222712_db_user
+  446  CLEAR
+  447  clear
+  448  mongosh "mongodb+srv://advancedb-ca2.d1so5kg.mongodb.net/" --apiVersion 1 --username x00222712_db_user
+  449  curl icanhazip.com
+  450  mongosh "mongodb+srv://advancedb-ca2.d1so5kg.mongodb.net/" --apiVersion 1 --username x00222712_db_user
+  451  clear
+  452  curl icanhazip.com
+  453  mongosh "mongodb+srv://advancedb-ca2.d1so5kg.mongodb.net/" --apiVersion 1 --username x00222712_db_user
+  454  clear
+  455  mongosh "mongodb+srv://advancedb-ca2.d1so5kg.mongodb.net/" --apiVersion 1 --username x00222712_db_user
+  456  curl icanhazip.com
+  457  mongosh "mongodb+srv://advancedb-ca2.d1so5kg.mongodb.net/" --apiVersion 1 --username x00222712_db_user
+  458  clear
+  459  docker run -d --name cb-lab -p 8080:8091 -p 8092-8096:8092-8096 -p 11210:11210
+  460  couchbase:latest
+  461  docker run -d --name cb-lab -p 8080:8091 -p 8092-8096:8092-8096 -p 11210:11210 couchbase:lastest
+  462  docker run -d --name cb-lab -p 8080:8091 -p 8092-8096:8092-8096 -p 11210:11210 couchbase:latest
+  463  curl icanhazip.com
+  464  docker exec -it cb-lab cbc cat hotel_tallaght_01 -U couchbase://localhost/travel sample –u Administrator -P password --scope inventory --collection hot 
+  465  docker exec -it cb-lab cbc cat hotel_tallaght_01 -U couchbase://localhost/travel sample –u admin -P password --scope inventory --collection hot 
+  466  clear
+  467  docker exec -it cb-lab cbc cat hotel_tallaght_01 -U couchbase://localhost/travel sample –u admin -P password --scope inventory --collection hot
+  468  docker -h
+  469  docker ps
+  470  docker exec -it cb-lab cbc cat hotel_tallaght_01 -U couchbase://localhost/travel sample –u Administrator -P password --scope inventory --collection hotel 
+  471  clear
+  472  docker exec -it cb-lab cbc cat hotel_tallaght_01 -U couchbase://localhost/travel sample –u admin -P password --scope inventory --collection hotel 
+  473  clear
+  474  docker exec -it cb-lab cbc cat hotel_tallaght_01 -U couchbase://localhost/travel-sample –u admin -P password --scope inventory --collection hotel 
+  475  clear
+  476  docker exec -it cb-lab cbc cat hotel_tallaght_01 -U couchbase://localhost/travel-sample -u admin -P password --scope inventory --collection hotel
+  477  docker exec -i cb-lab cbc create hotel_dublin_02 \ -V '{"type":"hotel","name":"Liffey View Inn","city":"Dublin","country":"Ireland","rating":4.2,"rooms_available":15}' \ -U couchbase://localhost/travel-sample -u admin -P password --scope inventory -- collection hotel
+  478  clear
+  479  docker exec -i cb-lab cbc create hotel_dublin_02  -V '{"type":"hotel","name":"Liffey View Inn","city":"Dublin","country":"Ireland","rating":4.2,"rooms_available":15}'  -U couchbase://localhost/travel-sample -u admin -P password --scope inventory -- collection hotel
+  480  docker exec -i cb-lab cbc create hotel_dublin_02 -V '{"type":"hotel","name":"Liffey View
+  481  Inn","city":"Dublin","country":"Ireland","rating":4.2,"rooms_available":15}' -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --
+  482  collection hotel
+  483  clear
+  484  docker exec -i cb-lab cbc create hotel_dublin_02 \ 
+  485  -V '{"type":"hotel","name":"Liffey View Inn","city":"Dublin","country":"Ireland","rating":4.2,"rooms_available":15}' -U couchbase://localhost/travel-sample -u admin -P password --scope inventory -- collection hotel
+  486  clear
+  487  docker exec -i cb-lab cbc create hotel_dublin_02 -V '{"type":"hotel","name":"Liffey View
+  488  Inn","city":"Dublin","country":"Ireland","rating":4.2,"rooms_available":15}' -U couchbase://localhost/travel-sample -u admin -P password --scope inventory --collection hotel
+  489  docker exec -i cb-lab cbc upsert hotel_dublin_02 -V '{"type":"hotel","name":"Liffey View
+  490  Inn","city":"Dublin","country":"Ireland","rating":4.4,"rooms_available":12}' -U couchbase://localhost/travel-sample -u admin -P password --scope inventory --collection hotel
+  491  clear
+  492  docker exec -i cb-lab cbc upsert hotel_dublin_02 -V '{"type":"hotel","name":"Liffey View Inn","city":"Dublin","country":"Ireland","rating" 4.4,"rooms_available":12}' -U couchbase://localhost/travel-sample -u admin -P password --scope inventory --collection hotel
+  493  clear
+  494  docker exec -i cb-lab cbc upsert hotel_dublin_02 -V '{"type":"hotel","name":"Liffey View Inn","city":"Dublin","country":"Ireland","rating" 4.4,"rooms_available":12}' -U couchbase://localhost/travel-sample -u admin -P password --scope inventory --collection hotel
+  495  clear
+  496  docker exec -i cb-lab cbc upsert hotel_dublin_02 -V '{"type":"hotel","name":"Liffey View Inn","city":"Dublin","country":"Ireland","rating" 4.4,"rooms_available":12}' -U couchbase://localhost/travel-sample -u admin -P password --scope inventory --collection hotel
+  497  clear
+  498  docker exec -i cb-lab cbc create promo_dublin_flash -V '{"discount":"20%","valid_city":"Dublin"}' \ 
+  499  --expiry 60 -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --collection hotel
+  500  --expiry 60 -U couchbase://localhost/travel-sample -u admin -P password --scope inventory --collection hotel
+  501  ls
+  502  cd devops
+  503  ls
+  504  mkdir CA2
+  505  clear
+  506  cd CA2
+  507  clea
+  508  clear
+  509  ########################################################################
+  510  CA2
+  511  clear
+  512  git clone git@github.com:pearse1104/devopsCA2q1.git
+  513  clear
+  514  ls
+  515  cd devopsCA2q1
+  516  git remote add origin git@github.com:X00222712/DevOpsCA2q1.git
+  517  git remote set-url origin git@github.com:X00222712/DevOpsCA2q1.git
+  518  git push -u origin main
+  519  la
+  520  mkdir .github
+  521  cd .github
+  522  mkdir workflows
+  523  cd workflows
+  524  touch cicd.yml
+  525  vi .
+  526  git commit -m "Workflow added"
+  527  git add .
+  528  git commit -m "Workflow added"
+  529  git push -u origin main
+  530  V. 
+  531  vi .
+  532  git add .
+  533  git commit -m "Workflow Fixed"
+  534  git push -u origin main
+  535  cd ../..
+  536  vi .
+  537  git add .
+  538  git commit -m "Check CICD"
+  539  git push -u origin main
+  540  vi .
+  541  git add .
+  542  git commit -m "Check CICD 2"
+  543  git push -u origin main
+  544  vi .
+  545  git commit -m "CICD 3"
+  546  git add .
+  547  git commit -m "CICD 3"
+  548  git push -u origin main
+  549  clear
+  550  vi .
+  551  git add .
+  552  vi .
+  553  git add .
+  554  git commit -m "CICD 4"
+  555  git push -u origin main
+  556  vi .
+  557  git commit -m "CICD 5 - Fix @4"
+  558  git add .
+  559  git commit -m "CICD 5 - Fix @4"
+  560  git push -u origin main
+  561  clear
+  562  vi .
+  563  git commit -m "CICD 6"
+  564  git add .
+  565  git commit -m "CICD 6"
+  566  git push -u origin main
+  567  whoami > me.txt
+  568  history > history.txt

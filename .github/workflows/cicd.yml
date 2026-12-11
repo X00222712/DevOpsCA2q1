@@ -27,9 +27,7 @@ jobs:
     needs: ci-html
     if: github.ref == 'refs/heads/main' && github.event_name == 'push'
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    environment: github-pages
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
